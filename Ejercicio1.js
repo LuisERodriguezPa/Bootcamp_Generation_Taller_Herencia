@@ -107,9 +107,9 @@ let costoTotal = 0
 for (let i in totalEmpleados) {
     costoTotal += totalEmpleados[i].salario
 }
-console.log("costo total mensual: "+costoTotal)
+console.log("costo total mensual: "+"$ "+costoTotal.toLocaleString("es-CO"))
 let costoTotalAnual = costoTotal * 12
-console.log("Costo total Anual: "+costoTotalAnual)
+console.log("Costo total Anual: "+"$ "+costoTotalAnual.toLocaleString("es-CO"))
 console.log("----------------------------------------------------")
 empleado5.desactivar()
 console.log(empleado5.info())
